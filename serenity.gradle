@@ -1,0 +1,5 @@
+// serenity.gradle - DESACTIVADO
+// He dejado este archivo como referencia. No se carga ni se aplica.
+// Para usar las dependencias de Serenity y Java 17 se ha actualizado directamente el `build.gradle`.
+// Si en el futuro quieres volver a aplicar configuraciones separadas, podemos restaurar el contenido original.
+
